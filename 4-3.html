@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="submit.php" method="GET">
+        Volume <input type="range" name="volume" min="0" max="100" value="50"> <br>
+
+   Username: <input type="text" name="username"> <br>
+   Password: <input type="password" name="password"> <br>
+   
+   <form action="/submit-form" method="POST">
+        Age: <input type="number" name="age" min="18" max="100" required> <br>
+      Birthday:  <input type="date" name="birthday" min="1920-01-01" max="2024-09-12" required> <br>
+
+        <input type="submit" value="Submit"> <br>
+        <input type="checkbox" name="hobby" value="t"> Tennis
+<input type="checkbox" name="hobby" value="m"> Music
+<input type="checkbox" name="hobby" value=“c“ checked> Codding <br>
+
+        <input type="radio" name="gender" value="m" checked> Male
+ <input type="radio" name="gender" value="f"> Female <br> <br>
+         <textarea name="comment" rows="4" cols="40" placeholder="Enter your comment here..."></textarea><br>
+
+ Choose a file: <br><br><br>
+ 
+    <input type="file" name="uploadedFile"><br><br>
+    
+    <input type="submit" value="Upload File">
+    my favourite fruits:
+    <select name="fruits" multiple size="3">
+    <option value="apple">Apple</option>
+    <option value="banana">Banana</option>
+    <option value="orange">Orange</option>
+    <option value="mango">Mango</option>
+</select> <br> <br>
+
+
+
+ 
+
+   <input type="submit" value="submit">
+   <input type="button" value="Ok" onclick="alert('Button clicked!')">
+    <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>
